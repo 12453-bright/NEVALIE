@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+     <title>NEVALIE</title>
+
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="author" content="">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/font-awesome.min.css">
+     <link rel="stylesheet" href="css/aos.css">
+
+     <link rel="stylesheet" href="css/tooplate-gymso-style.css">
+
+</head>
+<body data-spy="scroll" data-target="#navbarNav" data-offset="50">
+
+    <!-- MENU BAR -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">NEVALIE</a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-lg-auto">
+                    <li class="nav-item">
+                        <a href="./index.html" class="nav-link smoothScroll">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./index.html#about" class="nav-link smoothScroll">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./pkn.html" class="nav-link smoothScroll">Tanggung Jawab</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./sejarah.html" class="nav-link smoothScroll">Perkembangan</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./agama.html" class="nav-link smoothScroll">Menghargai</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="./pkwu.html" class="nav-link smoothScroll">Penerapan</a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+</head>
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Sejarah Kebudayaan Indonesia</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #000000; /* Background hitam */
+            color: white; /* Teks putih agar terbaca */
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 100px; /* Judul diturunkan */
+            margin-bottom: 40px;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: #fff; /* Garis timeline putih */
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .box {
+            padding: 20px;
+            background: #1a1a1a; /* Kotak timeline gelap tapi kontras */
+            border-radius: 6px;
+            width: 40%;
+            position: relative;
+            margin: 20px 0;
+            border: 1px solid #555;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 60%;
+        }
+
+        .box::after {
+            content: '';
+            position: absolute;
+            top: 15px;
+            width: 15px;
+            height: 15px;
+            background-color: #fff;
+            border-radius: 50%;
+            border: 3px solid #000; /* lingkaran putih dengan border hitam */
+        }
+
+        .left::after {
+            right: -20px;
+        }
+
+        .right::after {
+            left: -20px;
+        }
+
+        h3 {
+            color: #ffcc00; /* Judul kotak warna kontras */
+        }
+
+        p {
+            color: #ddd; /* Teks paragraf lebih terang dari kotak */
+        }
+
+        @media screen and (max-width: 768px) {
+            .box, .right, .left {
+                width: 100%;
+                left: 0 !important;
+                margin-left: 0;
+            }
+            .box::after {
+                left: 50% !important;
+                margin-left: -10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Timeline Sejarah Kebudayaan Indonesia</h1>
+
+    <div class="timeline">
+
+        <div class="box left">
+            <img src="images/praaksara.jpg" class="img-fluid" alt="Trainer">
+            <h3>Masa Praaksara</h3>
+            <p>Masyarakat pada masa praaksara hidup nomaden dan mengandalkan berburu, meramu, serta mulai menggunakan alat dari batu kasar hingga halus, kemudian bercocok tanam, beternak, menetap di permukiman, membangun bangunan megalitik, dan pada Zaman Logam mulai memanfaatkan perunggu dan besi dengan sistem sosial lebih teratur.</p>
+        </div>
+
+        <div class="box right">
+            <img src="images/hindu budha.jpg" class="img-fluid" alt="Trainer">
+            <h3>Masa Kerajaan Hindu-Buddha/Aksara</h3>
+            <p>Pada masa aksara, masyarakat sudah mengenal tulisan, sehingga perkembangan sosial, politik, dan agama terdokumentasi melalui prasasti dan naskah kuno, dipengaruhi budaya India, membangun pusat pendidikan, candi, patung, stupa, serta kompleks pemujaan, memiliki struktur sosial dan birokrasi lebih teratur, dan terlibat aktif dalam perdagangan internasional</p>
+        </div>
+
+        <div class="box left">
+            <img src="images/islam.jpeg" class="img-fluid" alt="Trainer">
+            <h3>Masa Kerajaan Islam</h3>
+            <p>Masuknya Islam ke Nusantara melalui perdagangan, perkawinan, dan pendidikan membawa kerajaan-kerajaan Islam seperti Samudera Pasai, Demak, dan Aceh, memengaruhi pemerintahan berbasis syariat, sastra, kaligrafi, arsitektur masjid tradisional, kesenian wayang dan gamelan, serta pendidikan melalui pesantren dan tulisan Arab Pegon, sehingga terjadi akulturasi budaya antara Islam dan tradisi lokal.</p>
+        </div>
+
+        <div class="box right">
+            <img src="images/kolonial.jpg" class="img-fluid" alt="Trainer">
+            <h3>Masa Kolonial</h3>
+            <p>Pengaruh kolonial Eropa, terutama Belanda, Portugis, Spanyol, dan Inggris, membawa sistem pemerintahan baru, pendidikan modern, agama, teknologi, dan gaya hidup Eropa, mengubah ekonomi melalui tanam paksa dan perkebunan, memengaruhi seni, arsitektur, pers, serta sastra modern, dan memunculkan kesadaran nasionalisme melalui organisasi seperti Budi Utomo, Sarekat Islam, dan Jong-Jong.</p>
+        </div>
+
+        <div class="box left">
+            <img src="images/pergerakan nasional.png" class="img-fluid" alt="Trainer">
+            <h3>Masa Pergerakan Nasional</h3>
+            <p>Pada masa pergerakan nasional, kebudayaan digunakan sebagai sarana perjuangan melawan penjajahan, dengan bahasa Indonesia sebagai pemersatu bangsa, pendidikan dan seni menjadi media penyebaran gagasan kebangsaan, serta karya sastra dan seni bernuansa perjuangan memperkuat kesadaran nasional dan persatuan rakyat.</p>
+        </div>
+
+        <div class="box right">
+            <img src="images/kemerdekaan.jpeg" class="img-fluid" alt="Trainer">
+            <h3>Masa Kemerdekaan</h3>
+            <p>Setelah proklamasi kemerdekaan, bahasa Indonesia digunakan secara luas di pemerintahan, sekolah, dan media, nilai kesetaraan mulai diterapkan, seni dan sastra berkembang dengan tema perjuangan dan nasionalisme, industri film dan pers nasional tumbuh, dan kebudayaan daerah dihargai sebagai bagian dari identitas nasional yang beragam.</p>
+        </div>
+
+        <div class="box left">
+            <img src="images/orde baru.jpg" class="img-fluid" alt="Trainer">
+            <h3>Masa Orde Baru</h3>
+            <p>Pada masa Orde Baru, kebudayaan Indonesia banyak dipengaruhi oleh kebijakan pemerintah yang kuat, masyarakat mengenal modernisasi melalui televisi, radio, dan transportasi, Pancasila menjadi asas tunggal, media dan karya seni disensor jika mengkritik pemerintah, politik bersifat otoriter, namun ilmu pengetahuan dan teknologi mengalami kemajuan pesat.</p>
+        </div>
+
+        <div class="box right">
+            <img src="images/reformasi.jpeg" class="img-fluid" alt="Trainer">
+            <h3>Masa Reformasi</h3>
+            <p>Masa Reformasi ditandai oleh kebebasan berpendapat, berkarya, dan mengkritik pemerintah, masuknya teknologi dan internet memengaruhi budaya modern, pemerintahan lebih transparan dan bertanggung jawab, sikap toleransi terhadap keberagaman meningkat, dan kebudayaan menjadi demokratis, kritis, modern, serta tetap menjunjung nilai moral dan persatuan bangsa.</p>
+        </div>
+
+    </div>
+    
+         <!-- FOOTER -->
+     <footer class="bg-dark text-center mt-5 p-3">
+        <p class="text-white">” Menjadi Pemimpin yang Peduli, Kreatif dan Berwawasan Global “
+     </footer>
+
+</body>
+</html>
